@@ -1,0 +1,8 @@
+
+{
+  "name": "Günlük Dua & Zikir",
+  "description": "Her gün bir dua ve huzur sunan, minimal tasarımlı zikir ve dua uygulaması.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
